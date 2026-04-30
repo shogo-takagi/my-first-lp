@@ -107,6 +107,56 @@ tabs.forEach((tab) => {
 });
 
 /* ============================
+   Contact Form Validation
+============================ */
+const contactForm = document.getElementById('contactForm');
+
+contactForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+
+  const nameEl = document.getElementById('contactName');
+  const emailEl = document.getElementById('contactEmail');
+  const messageEl = document.getElementById('contactMessage');
+  const nameError = document.getElementById('nameError');
+  const emailError = document.getElementById('emailError');
+  const messageError = document.getElementById('messageError');
+
+  [nameEl, emailEl, messageEl].forEach(el => el.classList.remove('error'));
+  nameError.textContent = '';
+  emailError.textContent = '';
+  messageError.textContent = '';
+
+  let valid = true;
+
+  if (!nameEl.value.trim()) {
+    nameEl.classList.add('error');
+    nameError.textContent = 'お名前を入力してください。';
+    valid = false;
+  }
+
+  if (!emailEl.value.trim()) {
+    emailEl.classList.add('error');
+    emailError.textContent = 'メールアドレスを入力してください。';
+    valid = false;
+  } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value.trim())) {
+    emailEl.classList.add('error');
+    emailError.textContent = '正しいメールアドレスの形式で入力してください。';
+    valid = false;
+  }
+
+  if (!messageEl.value.trim()) {
+    messageEl.classList.add('error');
+    messageError.textContent = 'お問い合わせ内容を入力してください。';
+    valid = false;
+  }
+
+  if (valid) {
+    alert('送信しました');
+    contactForm.reset();
+  }
+});
+
+/* ============================
    Active nav link highlight on scroll
 ============================ */
 const sections = document.querySelectorAll('section[id], .hero[id]');

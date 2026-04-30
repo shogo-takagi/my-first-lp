@@ -586,6 +586,98 @@ img { display: block; max-width: 100%; }
 }
 
 /* ============================
+   Contact
+============================ */
+.contact {
+  background: var(--bg-2);
+  padding: 7rem 2rem;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.contact__inner {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.contact__header {
+  margin-bottom: 3rem;
+}
+
+.contact__desc {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: -0.5rem;
+}
+
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-label {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.form-input {
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  color: var(--cream);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 300;
+  padding: 0.9rem 1.1rem;
+  outline: none;
+  transition: border-color var(--transition);
+  width: 100%;
+  border-radius: 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.form-input::placeholder {
+  color: rgba(138, 125, 107, 0.5);
+}
+
+.form-input:focus {
+  border-color: var(--gold);
+}
+
+.form-input.error {
+  border-color: #c85a5a;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.form-error {
+  font-size: 0.75rem;
+  color: #c85a5a;
+  min-height: 1rem;
+  display: block;
+}
+
+.contact__submit {
+  align-self: flex-start;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  background: none;
+}
+
+/* ============================
    Footer
 ============================ */
 .footer {
