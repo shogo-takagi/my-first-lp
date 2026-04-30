@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAFE ODEKA — A Cup of Stillness</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">CAFE ODEKA</a>
+      <button class="nav__burger" id="burger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#hero" class="nav__link">Home</a>
+        <a href="#menu" class="nav__link">Menu</a>
+        <a href="#access" class="nav__link">Access</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content">
+      <p class="hero__sub reveal">A Cup of Stillness</p>
+      <h1 class="hero__title reveal">
+        時を忘れる、<br />一杯と静寂。
+      </h1>
+      <p class="hero__desc reveal">
+        こだわりの豆、丁寧な抽出。<br />
+        日常に、特別なひとときを。
+      </p>
+      <a href="#menu" class="btn reveal">メニューを見る</a>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <div class="about__inner">
+      <div class="about__text reveal">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">コーヒーとともに、<br />あなたの時間を。</h2>
+        <p>CAFE ODEKA は、2018年に東京・三軒茶屋の路地裏に生まれた小さなコーヒーショップです。世界各地のシングルオリジン豆をバリスタが丁寧にハンドドリップし、素材本来の味わいをそのままお届けします。</p>
+      </div>
+      <div class="about__numbers reveal">
+        <div class="about__stat">
+          <span class="about__num">12</span>
+          <span class="about__label">Origins</span>
+        </div>
+        <div class="about__stat">
+          <span class="about__num">6</span>
+          <span class="about__label">Baristas</span>
+        </div>
+        <div class="about__stat">
+          <span class="about__num">∞</span>
+          <span class="about__label">Stories</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="menu" id="menu">
+    <div class="menu__inner">
+      <div class="menu__header reveal">
+        <p class="section-label">Menu</p>
+        <h2 class="section-title">こだわりの一杯</h2>
+      </div>
+
+      <div class="menu__tabs reveal" id="menuTabs">
+        <button class="menu__tab active" data-tab="coffee">Coffee</button>
+        <button class="menu__tab" data-tab="noncoffee">Non Coffee</button>
+        <button class="menu__tab" data-tab="food">Food</button>
+      </div>
+
+      <!-- Coffee -->
+      <div class="menu__grid" id="tab-coffee">
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">☕</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Espresso</h3>
+            <p class="menu-card__desc">深煎りブレンドを高圧で抽出。濃厚なクレマと余韻が続く一杯。</p>
+            <span class="menu-card__price">¥480</span>
+          </div>
+        </article>
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">☕</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Flat White</h3>
+            <p class="menu-card__desc">リストレットにマイクロフォームのミルクを合わせた滑らかな一杯。</p>
+            <span class="menu-card__price">¥620</span>
+          </div>
+        </article>
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">☕</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Pour Over</h3>
+            <p class="menu-card__desc">その日のおすすめシングルオリジンをハンドドリップで丁寧に。</p>
+            <span class="menu-card__price">¥720</span>
+          </div>
+        </article>
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">☕</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Cappuccino</h3>
+            <p class="menu-card__desc">エスプレッソとスチームドミルク、フォームの黄金比。</p>
+            <span class="menu-card__price">¥580</span>
+          </div>
+        </article>
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">☕</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Cold Brew</h3>
+            <p class="menu-card__desc">12時間低温抽出。まろやかで深みのある冷製コーヒー。</p>
+            <span class="menu-card__price">¥650</span>
+          </div>
+        </article>
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">☕</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Affogato</h3>
+            <p class="menu-card__desc">バニラジェラートにエスプレッソを注いだデザートドリンク。</p>
+            <span class="menu-card__price">¥780</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Non Coffee -->
+      <div class="menu__grid hidden" id="tab-noncoffee">
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">🍵</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Matcha Latte</h3>
+            <p class="menu-card__desc">京都産宇治抹茶をスチームミルクで割った、まろやかな一杯。</p>
+            <span class="menu-card__price">¥680</span>
+          </div>
+        </article>
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">🍫</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Cacao Latte</h3>
+            <p class="menu-card__desc">ペルー産カカオを贅沢に使ったリッチなホットチョコレート。</p>
+            <span class="menu-card__price">¥720</span>
+          </div>
+        </article>
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">🌿</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Herb Soda</h3>
+            <p class="menu-card__desc">フレッシュハーブとトニックウォーターの爽やかなノンアル。</p>
+            <span class="menu-card__price">¥580</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Food -->
+      <div class="menu__grid hidden" id="tab-food">
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">🥐</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Butter Croissant</h3>
+            <p class="menu-card__desc">フランス産発酵バターを使った、毎朝焼きたてのクロワッサン。</p>
+            <span class="menu-card__price">¥380</span>
+          </div>
+        </article>
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">🍰</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Basque Cheesecake</h3>
+            <p class="menu-card__desc">表面は香ばしく、中はとろける独自レシピのチーズケーキ。</p>
+            <span class="menu-card__price">¥520</span>
+          </div>
+        </article>
+        <article class="menu-card reveal">
+          <div class="menu-card__icon">🍞</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Avocado Toast</h3>
+            <p class="menu-card__desc">自家製サワードウにアボカドとフェタチーズをのせた朝食の定番。</p>
+            <span class="menu-card__price">¥850</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Access -->
+  <section class="access" id="access">
+    <div class="access__inner">
+      <div class="access__info reveal">
+        <p class="section-label">Access</p>
+        <h2 class="section-title">お店へのアクセス</h2>
+
+        <div class="access__detail">
+          <div class="access__item">
+            <span class="access__icon">📍</span>
+            <div>
+              <strong>住所</strong>
+              <p>東京都世田谷区三軒茶屋 2-14-8<br />ODEKA BLDG. 1F</p>
+            </div>
+          </div>
+          <div class="access__item">
+            <span class="access__icon">🚃</span>
+            <div>
+              <strong>アクセス</strong>
+              <p>東急田園都市線・世田谷線<br />三軒茶屋駅 北口より徒歩5分</p>
+            </div>
+          </div>
+          <div class="access__item">
+            <span class="access__icon">🕐</span>
+            <div>
+              <strong>営業時間</strong>
+              <p>月〜金　8:00 – 20:00<br />土・日　9:00 – 21:00<br /><small>不定休あり</small></p>
+            </div>
+          </div>
+          <div class="access__item">
+            <span class="access__icon">📞</span>
+            <div>
+              <strong>お問い合わせ</strong>
+              <p>03-XXXX-XXXX<br />hello@cafe-odeka.jp</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="access__map reveal">
+        <div class="map-placeholder">
+          <div class="map-placeholder__inner">
+            <div class="map-pin">
+              <div class="map-pin__dot"></div>
+              <div class="map-pin__ring"></div>
+            </div>
+            <p class="map-placeholder__label">三軒茶屋駅 北口より<br />徒歩 5分</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__logo">CAFE ODEKA</p>
+      <p class="footer__copy">© 2026 CAFE ODEKA. All rights reserved.</p>
+      <nav class="footer__nav">
+        <a href="#hero">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#access">Access</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
